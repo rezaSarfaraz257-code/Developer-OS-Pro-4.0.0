@@ -14,7 +14,7 @@ gunicorn==26.2.0
 psycopg[binary,pool]==3.3.9
 whitenoise==6.12.0
 channels>=4.3.2,<5
-redis>=8.1.0,<9
+redis>=8.2.0,<9
 boto3>=1.43.125,<2
 python-json-logger==4.2.0
 
