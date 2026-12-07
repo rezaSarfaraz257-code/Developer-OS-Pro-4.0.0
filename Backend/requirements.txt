@@ -1,5 +1,5 @@
 asgiref==3.13.0
-Django==6.1.3
+Django==6.1.4
 django-cors-headers==4.9.0
 djangorestframework==3.18.3
 djangorestframework_simplejwt==5.5.1
@@ -18,6 +18,6 @@ redis>=8.1.0,<9
 boto3>=1.43.125,<2
 python-json-logger==4.2.0
 
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 
 channels-redis==4.3.0
